@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammed Atifuddin portfolio mobile preview</title>
+  <desc id="desc">A mobile portfolio landing page preview with navigation, developer introduction and project card.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a0f1e"/><stop offset="1" stop-color="#102a3a"/></linearGradient></defs>
+  <rect width="390" height="844" rx="28" fill="#cbd5e1"/><rect x="12" y="12" width="366" height="820" rx="22" fill="url(#bg)"/>
+  <rect x="34" y="40" width="322" height="42" rx="10" fill="#111827"/><text x="55" y="67" fill="#f8fafc" font-family="Arial, sans-serif" font-weight="700" font-size="17">MA<tspan fill="#2dd4bf">.</tspan></text><path d="M311 54h22M311 61h22M311 68h22" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="45" y="184" fill="#5eead4" font-family="monospace" font-size="14">Hi, my name is</text>
+  <text x="44" y="238" fill="#f8fafc" font-family="Arial, sans-serif" font-weight="700" font-size="32">Mohammed</text><text x="44" y="276" fill="#f8fafc" font-family="Arial, sans-serif" font-weight="700" font-size="32">Atifuddin</text>
+  <text x="45" y="320" fill="#cbd5e1" font-family="Arial, sans-serif" font-weight="600" font-size="17">Full Stack Developer</text><text x="45" y="346" fill="#cbd5e1" font-family="Arial, sans-serif" font-weight="600" font-size="17">Python Developer · AI Enthusiast</text>
+  <text x="45" y="395" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Building reliable software with Python,</text><text x="45" y="417" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">APIs, full-stack tools and practical AI.</text>
+  <rect x="45" y="455" width="138" height="42" rx="8" fill="#0d9488"/><text x="67" y="481" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="700">Get in Touch</text><rect x="193" y="455" width="151" height="42" rx="8" fill="none" stroke="#475569"/><text x="210" y="481" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="13" font-weight="700">Download Resume</text>
+  <text x="45" y="570" fill="#5eead4" font-family="monospace" font-size="14">04. Projects</text><text x="45" y="610" fill="#f8fafc" font-family="Arial, sans-serif" font-weight="700" font-size="28">Things I've Built</text><rect x="45" y="628" width="62" height="4" rx="2" fill="#2dd4bf"/>
+  <rect x="45" y="668" width="299" height="120" rx="14" fill="#111b2d" stroke="#26354c"/><text x="66" y="704" fill="#5eead4" font-family="Arial, sans-serif" font-size="18" font-weight="700">SupportPilot AI</text><text x="66" y="732" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13">AI-assisted support ticket platform</text><text x="66" y="762" fill="#2dd4bf" font-family="monospace" font-size="11">Python · FastAPI · Gemini API</text>
+</svg>

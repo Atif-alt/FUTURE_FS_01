@@ -30,6 +30,7 @@ export default function Experience() {
                         </h3>
                         <p className="mt-0.5 text-sm font-medium text-teal-600 dark:text-teal-400">
                           {job.org}
+                          {job.date ? ` · ${job.date}` : ''}
                         </p>
                         <ul className="mt-3 list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
                           {job.points.map((point) => (

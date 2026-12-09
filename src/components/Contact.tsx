@@ -35,6 +35,7 @@ export default function Contact() {
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
   const [status, setStatus] = useState<Status>('idle');
   const [serverError, setServerError] = useState<string>('');
+  const [successMessage, setSuccessMessage] = useState<string>('');
 
   const set = (field: keyof FormState) => (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -46,6 +47,7 @@ export default function Contact() {
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setServerError('');
+    setSuccessMessage('');
     const nextErrors = validate(form);
     setErrors(nextErrors);
     if (Object.values(nextErrors).some(Boolean)) return;
@@ -68,10 +70,21 @@ export default function Contact() {
           }),
         }
       );
-      const data = await response.json().catch(() => null);
-      if (!response.ok) {
+      const data = (await response.json().catch(() => null)) as {
+        ok?: boolean;
+        error?: string;
+        notification?: 'sent' | 'failed' | 'not_configured';
+      } | null;
+      if (!response.ok || data?.ok !== true) {
         throw new Error(data?.error || 'Message could not be sent. Please try again.');
       }
+      setSuccessMessage(
+        data.notification === 'sent'
+          ? 'Thanks for reaching out. Your message was saved and an email alert was sent.'
+          : data.notification === 'failed'
+            ? 'Your message was saved, but the email alert could not be delivered.'
+            : 'Your message was saved. Email alerts are not configured yet.'
+      );
       setStatus('success');
       setForm({ name: '', email: '', subject: '', message: '' });
     } catch (err) {
@@ -107,11 +120,14 @@ export default function Contact() {
                   Message sent!
                 </h3>
                 <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-                  Thanks for reaching out. I will get back to you soon.
+                  {successMessage}
                 </p>
                 <button
                   type="button"
-                  onClick={() => setStatus('idle')}
+                  onClick={() => {
+                    setStatus('idle');
+                    setSuccessMessage('');
+                  }}
                   className="mt-6 rounded-lg border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:border-teal-500 hover:text-teal-600 dark:border-slate-700 dark:text-slate-300 dark:hover:border-teal-400 dark:hover:text-teal-400"
                 >
                   Send another message
