@@ -9,13 +9,13 @@
 ## Brand personality & voice
 
 - Professional, honest, no fabrication: no fake testimonials, stats, dates, or placeholder links.
-- Facts-only tone; disabled/honest placeholders (e.g., resume button visibly disabled until `public/resume.pdf` added).
+- Facts-only tone; UI reflects real state (e.g., success/error shown only from actual results).
 
 ## Visual design & UX direction
 
 - Premium developer portfolio: dark/light theme toggle with persisted visitor preference, elegant typography, subtle scroll-reveal animations, professional colors, accessible contrast.
 - Mobile-first responsive layout (phone/tablet/desktop).
-- Sections: Hero (name, three roles, contact/social buttons), About, Education (CGPA badge), grouped Technical Skills, Project cards, internship timeline + certifications, Contact form, Footer with LinkedIn/GitHub.
+- Sections: Hero (name, three roles, contact/social/resume buttons), About, Education (CGPA badge), grouped Technical Skills, Project cards, internship timeline + certifications, Contact form, Footer with LinkedIn/GitHub.
 
 ## Decisions, constraints & rationale
 
@@ -25,10 +25,11 @@
 - Project links only where verified: SupportPilot AI (GitHub + live demo), Spam Email Classifier (GitHub); no invented repo URLs for other projects.
 - Social links: LinkedIn and GitHub as provided by user.
 - Email notification delivery to inbox is documented as optional in README but not yet configured.
+- Resume: user uploaded `Mohammed_Atifuddin_Resume_Dec2026.pdf`; Hero "Download Resume" button now downloads it directly (no longer disabled). README setup instructions updated to reference this file.
 
 ## Open questions & assumptions
 
-- Resume PDF not yet provided; feature gated behind `public/resume.pdf`.
+- Resume is now resolved — file provided and wired into the Hero download button.
 - Optional email notifications (e.g., via email service) still need configuration for inbox delivery.
 - Internship descriptions kept factual; exact dates/achievements were not available from user.
 - Whether the old portfolio site will come back online (content migration possible later).

@@ -68,7 +68,7 @@ Deploy the `dist/` folder to any static host (Netlify, Vercel, Cloudflare Pages,
 
 ## Resume
 
-Add the resume PDF at `public/resume.pdf` and flip the disabled resume button in `src/components/Hero.tsx` to a real `<a href="/resume.pdf" download>` link. Until a real resume is uploaded, the button is intentionally disabled rather than faking a download.
+The current resume is available from the hero section as a direct download: `public/Mohammed_Atifuddin_Resume_Dec2026.pdf`. Replace that file and update the link in `src/components/Hero.tsx` when a new version is ready.
 
 ## Customizing Content
 

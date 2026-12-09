@@ -35,15 +35,14 @@ export default function Hero() {
               Get in Touch
               <ArrowRight className="h-4 w-4" aria-hidden />
             </a>
-            <button
-              type="button"
-              disabled
-              title="Resume will be available soon"
-              className="inline-flex cursor-not-allowed items-center gap-2 rounded-lg border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-500 dark:border-slate-700 dark:text-slate-400"
+            <a
+              href="/Mohammed_Atifuddin_Resume_Dec2026.pdf"
+              download
+              className="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition-all hover:border-teal-500 hover:text-teal-600 dark:border-slate-700 dark:text-slate-300 dark:hover:border-teal-400 dark:hover:text-teal-400"
             >
               <Download className="h-4 w-4" aria-hidden />
-              Resume
-            </button>
+              Download Resume
+            </a>
             <a
               href={socials.github}
               target="_blank"
