@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammed Atifuddin portfolio desktop preview</title>
+  <desc id="desc">A dark portfolio landing page preview with navigation, developer introduction and project highlights.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a0f1e"/><stop offset="1" stop-color="#102a3a"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" rx="24" fill="#e2e8f0"/>
+  <rect x="38" y="38" width="1524" height="924" rx="16" fill="url(#bg)"/>
+  <circle cx="76" cy="70" r="7" fill="#fb7185"/><circle cx="100" cy="70" r="7" fill="#fbbf24"/><circle cx="124" cy="70" r="7" fill="#34d399"/>
+  <rect x="160" y="56" width="1300" height="42" rx="10" fill="#111827"/>
+  <text x="190" y="84" fill="#f8fafc" font-family="Arial, sans-serif" font-weight="700" font-size="18">MA<tspan fill="#2dd4bf">.</tspan></text>
+  <text x="930" y="83" fill="#94a3b8" font-family="Arial, sans-serif" font-size="15">About</text><text x="1000" y="83" fill="#94a3b8" font-family="Arial, sans-serif" font-size="15">Skills</text><text x="1060" y="83" fill="#94a3b8" font-family="Arial, sans-serif" font-size="15">Projects</text><text x="1150" y="83" fill="#94a3b8" font-family="Arial, sans-serif" font-size="15">Experience</text><rect x="1280" y="66" width="105" height="24" rx="6" fill="#0d9488"/><text x="1301" y="83" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hire Me</text>
+  <text x="185" y="245" fill="#5eead4" font-family="monospace" font-size="18">Hi, my name is</text>
+  <text x="180" y="320" fill="#f8fafc" font-family="Arial, sans-serif" font-weight="700" font-size="59">Mohammed Atifuddin</text>
+  <text x="184" y="370" fill="#cbd5e1" font-family="Arial, sans-serif" font-weight="600" font-size="25">Full Stack Developer · Python Developer · AI Enthusiast</text>
+  <text x="184" y="424" fill="#94a3b8" font-family="Arial, sans-serif" font-size="18">Building reliable backends, full-stack applications and practical AI/ML projects.</text>
+  <rect x="184" y="474" width="130" height="44" rx="8" fill="#0d9488"/><text x="212" y="502" fill="#fff" font-family="Arial, sans-serif" font-size="15" font-weight="700">Get in Touch</text>
+  <rect x="330" y="474" width="170" height="44" rx="8" fill="none" stroke="#475569"/><text x="350" y="502" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="15" font-weight="700">Download Resume</text>
+  <text x="184" y="604" fill="#5eead4" font-family="monospace" font-size="15">04. Projects</text><text x="184" y="650" fill="#f8fafc" font-family="Arial, sans-serif" font-weight="700" font-size="34">Things I've Built</text><rect x="184" y="671" width="64" height="4" rx="2" fill="url(#line)"/>
+  <rect x="184" y="720" width="360" height="170" rx="14" fill="#111b2d" stroke="#26354c"/><rect x="570" y="720" width="360" height="170" rx="14" fill="#111b2d" stroke="#26354c"/><rect x="956" y="720" width="360" height="170" rx="14" fill="#111b2d" stroke="#26354c"/>
+  <text x="210" y="765" fill="#5eead4" font-family="Arial, sans-serif" font-size="19" font-weight="700">SupportPilot AI</text><text x="210" y="796" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">AI-assisted support ticket platform</text><text x="210" y="842" fill="#2dd4bf" font-family="monospace" font-size="12">Python · FastAPI · Gemini API</text>
+  <text x="596" y="765" fill="#5eead4" font-family="Arial, sans-serif" font-size="19" font-weight="700">Spam Email Classifier</text><text x="596" y="796" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">NLP and TF-IDF classification pipeline</text><text x="596" y="842" fill="#2dd4bf" font-family="monospace" font-size="12">Python · Scikit-learn · Pandas</text>
+  <text x="982" y="765" fill="#5eead4" font-family="Arial, sans-serif" font-size="19" font-weight="700">Student Management API</text><text x="982" y="796" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Validated REST API with automated tests</text><text x="982" y="842" fill="#2dd4bf" font-family="monospace" font-size="12">FastAPI · SQLite · Pytest</text>
+</svg>
