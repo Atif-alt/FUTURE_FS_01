@@ -1,0 +1,77 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidStatus(status) {
+      return status in ['New', 'Contacted', 'Qualified', 'Converted', 'Lost'];
+    }
+
+    function isValidSource(source) {
+      return source in ['Website', 'LinkedIn', 'Referral', 'Email', 'Social Media', 'Other'];
+    }
+
+    function isValidLead(data) {
+      return data.keys().hasAll([
+          'ownerId',
+          'fullName',
+          'email',
+          'status',
+          'source',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.ownerId is string &&
+        data.fullName is string &&
+        data.fullName.size() >= 2 &&
+        data.fullName.size() <= 120 &&
+        data.email is string &&
+        data.email.size() >= 3 &&
+        data.email.size() <= 160 &&
+        isValidStatus(data.status) &&
+        isValidSource(data.source) &&
+        data.createdAt is string &&
+        data.updatedAt is string;
+    }
+
+    match /leads/{leadId} {
+      allow read: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+
+      allow create: if isSignedIn() &&
+        request.resource.data.ownerId == request.auth.uid &&
+        isValidLead(request.resource.data);
+
+      allow update: if isSignedIn() &&
+        resource.data.ownerId == request.auth.uid &&
+        request.resource.data.ownerId == resource.data.ownerId &&
+        request.resource.data.createdAt == resource.data.createdAt &&
+        isValidLead(request.resource.data);
+
+      allow delete: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+
+      match /notes/{noteId} {
+        allow read: if isSignedIn() &&
+          get(/databases/$(database)/documents/leads/$(leadId)).data.ownerId == request.auth.uid;
+
+        allow create: if isSignedIn() &&
+          get(/databases/$(database)/documents/leads/$(leadId)).data.ownerId == request.auth.uid &&
+          request.resource.data.ownerId == request.auth.uid &&
+          request.resource.data.leadId == leadId &&
+          request.resource.data.content is string &&
+          request.resource.data.content.size() >= 1 &&
+          request.resource.data.content.size() <= 2000 &&
+          request.resource.data.createdAt is string;
+
+        allow delete: if isSignedIn() &&
+          get(/databases/$(database)/documents/leads/$(leadId)).data.ownerId == request.auth.uid;
+      }
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
